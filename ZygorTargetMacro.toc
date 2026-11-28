@@ -1,0 +1,13 @@
+## Interface: 11509, 38002, 50504, 120007, 120105, 16001
+## Title: |cffffffffZygor Target Macro|r
+## Notes: Automatically maintains a spammable targeting and raid-marking macro (ZGVTargeting) for your active Zygor guide step.
+## Author: RelevantJesse
+## Version: @project-version@
+## Category: Quests
+## OptionalDeps: ZygorGuidesViewer, ZygorGuidesViewerClassic, ZygorGuidesViewerClassicTBC, ZygorGuidesViewerClassicWOTLK, ZygorGuidesViewerClassicCATA, ZygorGuidesViewerClassicMOP, ZygorGuidesViewerForever
+## SavedVariables: ZygorTargetMacroDB
+## X-License: MIT
+## X-Website: https://github.com/RelevantJesse/ZygorTargetMacro
+# ## X-Curse-Project-ID:
+
+ZygorTargetMacro.lua

@@ -1,0 +1,10 @@
+package-as: ZygorTargetMacro
+
+enable-nolib-creation: no
+
+ignore:
+  - .github
+  - .gitignore
+  - dist
+  - README.md
+  - LICENSE
